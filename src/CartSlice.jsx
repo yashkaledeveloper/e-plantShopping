@@ -20,8 +20,6 @@ const CartSlice = createSlice({
         });
       }
 
-      // console.log(JSON.parse(JSON.stringify(state.items)));
-
     },
     removeItem: (state, action) => {
       state.items = state.items.filter(
